@@ -1,0 +1,21 @@
+TestCase 1:
+long depositAmount = Long.MAX_VALUE;
+console.log:
+--- GIAO D?CH N?P TI?N ---
+S? d? v??t quá gi?i h?n cho phép.
+--- TH?NG K? CHI TI?U ---
+Chi tiêu trung bình m?i giao d?ch: 0 VN?
+Ch??ng trình k?t thúc bình th??ng.
+TestCase 2:
+long depositAmount = -1L;
+console.log:
+--- GIAO D?CH N?P TI?N ---
+S? ti?n n?p không h?p l?.
+TestCase 3:
+long depositAmount = 1000000L;
+console.log:
+--- GIAO D?CH N?P TI?N ---
+S? d? sau khi n?p: 2148000000 VN?
+--- TH?NG K? CHI TI?U ---
+Chi tiêu trung bình m?i giao d?ch: 0 VN?
+Ch??ng trình k?t thúc bình th??ng.
